@@ -1,0 +1,24 @@
+{
+  "name": "claude-wchat",
+  "version": "0.1.0",
+  "description": "Bridge WeChat ClawBot messages into Claude, Codex, OpenCode, or another local agent CLI.",
+  "author": {
+    "name": "Jack Wang"
+  },
+  "license": "MIT",
+  "keywords": ["wechat", "claude", "codex", "opencode", "agent"],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Claude WChat",
+    "shortDescription": "Use WeChat ClawBot to talk to local agent sessions.",
+    "longDescription": "Login to WeChat with a QR code, then bridge WeChat ClawBot messages to Claude, Codex, OpenCode, or a custom local agent command.",
+    "developerName": "Jack Wang",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Automation"],
+    "defaultPrompt": [
+      "Run /wchat_login to connect WeChat.",
+      "Bridge this coding session to WeChat.",
+      "Run /wchat_logout to disconnect WeChat."
+    ]
+  }
+}

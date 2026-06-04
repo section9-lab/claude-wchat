@@ -1,0 +1,4 @@
+interface:
+  display_name: "WChat"
+  short_description: "Bridge WeChat to local agent sessions."
+  default_prompt: "Use $wchat to connect this coding session to WeChat."

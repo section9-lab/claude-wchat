@@ -1,0 +1,9 @@
+{
+  "name": "claude-wchat",
+  "version": "0.1.0",
+  "description": "Bridge WeChat ClawBot messages into Claude, Codex, OpenCode, or another local agent CLI.",
+  "author": {
+    "name": "Jack Wang"
+  },
+  "license": "MIT"
+}
